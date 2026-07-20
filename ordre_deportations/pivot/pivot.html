@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>Pivot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+	<?php
+session_start();
+
+// Si l'utilisateur n'a pas passé la vérification du mot de passe, rediriger vers la page d'accueil
+if (!isset($_SESSION['auth']) || $_SESSION['auth'] !== true) {
+    header('Location: acces_pivot.php');
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>Informations sur les membres du pivot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bienvenue sur la page des membres du pivot</h1>
+    <p>Voici les informations que vous avez demandées...</p>
+</body>
+</html>
+
+	<ul><a href="acces_pivot.html">Retour page de connexion</a>
+			
+        </ul>
+        <h1>Pivot</h1><br>
+        <p>Tu trouveras sur le tableau suivant les informations dont Blaise dispose sur chaque personne qui sera du pivot :</p><br>
+
+        <table border="1">
+            <tr>
+                
+                
+				<th rowspan="2"><center>code</center></th>
+                <th rowspan="2"><center>Tél/WhatsApp</center></th>
+                <th rowspan="2"><center>Courriel</center></th>
+                <th rowspan="2"><center>Facebook</center></th>
+                <th rowspan="2"><center>LinkedIn</center></th>
+				<th rowspan="2"><center>Instagram</center></th>
+				<th rowspan="2"><center>tik-tok</center></th>
+				<th rowspan="2"><center>Youtube</center></th>
+				<th rowspan="2"><center>date de naissance</center></th>
+                <th rowspan="2"><center>Résidence</center></th>
+                <th rowspan="2"><center>Profession</center></th>
+                <th rowspan="2"><center>Situation matrimoniale</center></th>
+                
+                <th><center>Infos complémentaires</center></th>
+            </tr>
+
+		<tr>
+            	
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>PLMA</center></td>
+                <td title="+33 6 50 46 09 90" style=background-color:green><center></center></td>
+                <td title="maurice_andriamhiaja@ymail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/maurice-andriamihaja-6093769">PLMA<small></small></a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><a href="https://www.tiktok.com/@mauriceandriamiha">PLMA</a></center></td>
+				<td style=background-color:orange><center><a href="https://www.youtube.com/watch?v=uHg-xun7oBU">PLMA</a></center></td>
+                <td title="14/11/1949" style=background-color:orange><center></center></td>
+				<td title="65ter, rue Princesse<br>Le Vésinet" style=background-color:orange><center></center></td>
+				<td style=background-color:orange><center>entrepreneur</center></td>
+				<td style=background-color:green><center>en couple avec PLAR<br>père de PBMG et OBCA</center></td>
+                <td style=background-color:green><center>conjoint de PLAR</center></td>
+            </tr>
+			
+			
+			<tr>
+               
+                
+				<td><center>PISA</center></td>
+                <td style=background-color:red><center></center></td>
+                <td title="sarah.art@hotmail.com"  style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://fr.linkedin.com/in/sarah-artot-3032b51a">PISA</a></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center>Île-de-France</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center>en couple<br />fille née vers 2018</center></td>
+                <td style=background-color:green><center>Blaise a visité son appartement le vendredi 13 mars 2020 dans l'éventualité d'un échange <i>Échanger Habiter</i.</center></td>
+            </tr>
+			
+			
+            
+			
+			<tr>
+               
+                
+				<td><center>PLRC</center></td>
+                <td title=">+33 6 37 29 77 39" style=background-color:orange><center</center></td>
+                <td title="romain.claudot@hotmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://www.facebook.com/romain.claudot.1?locale=mt_MT">PLRC</a></small></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://fr.linkedin.com/in/romain-claudot">PLRC</a></small></center></td>
+				<td title="romimpro" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><a href="https://www.youtube.com/@romainclaudot2639">PLRC</a></center></td>
+				<td title="06/07/1993" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center>Lagny-sur-Marne</center></td>
+                <td style=background-color:orange><center>programmeur</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>était chez les Grands Méchants Flous (Paris) et/ou la Litho (Thorigny-sur-Marne) : ligues d'improvisation en 2017-2018. Y est-il toujours ?</center></td>
+            </tr>
+			
+			<tr>
+			
+			<td><center>PGTC</center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="cloitre.tanguy@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=100005571795282">PGTC</a></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/tanguy-cloitre-468145ab">PGTC</a></center></td>
+			<td style=background-color:orange><center><a href="https://www.instagram.com/tanguycloitre/">PGTC</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="07/09/1993" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center>Grenoble</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			
+			<td style=background-color:green><center>suivait le même cours d'EPS au lycée Philippine Duchesne (Corenc).</center></td>
+			</tr>
+			
+			
+			<tr>
+                
+                
+				<td><center>PRLD</center></td>
+                <td title="+33 6 47 22 43 28" style=background-color:orange><center></center></td>
+                <td title="louise.dorsy@lilo.fr" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://www.facebook.com/louise.dorsy?locale=mt_MT">PRLD</a></small></center></td>
+				<td style=background-color:red><center><br><small></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td title="10/05/1993" style=background-color:orange><center></center></td>
+                <td title="5 grande rue Pierre Braun
+				Rixheim" style=background-color:orange><center></center></td>
+				
+                <td style=background-color:orange><center>psychomotricienne</center></td>
+                <td style=background-color:orange><center>en couple avec Grégoire</center></td>
+                <td style=background-color:green><center>a fait de l'improvisation théâtrale chez les Incubés (atelier des Malades de l'Imaginaire, Paris XII<sup>ème</sup>) en 2015-2016</center></td>
+            </tr>
+			
+			
+			
+			
+			
+			<tr>
+                
+                
+				<td><center>PBMG</center></td>
+                <td title="+41 76 389 47 37" style=background-color:orange><center></center></td>
+                <td title="muriel.andriamihaja@gmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><br><small><a href="https://ch.linkedin.com/in/murielandriamihaja">PBMG</a></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td title="06/09/1980" style=background-color:green><center></center></td>
+                <td title="St-Albanring 18
+				Basel" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>mariée à Luis.<br />Lucie née en 2017.<br />Claire née en 2019.<br /></center></td>
+                <td style=background-color:green><center>cousine maternelle de Blaise.</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>PPAK</center></td>
+                <td title="+33 6 17 46 62 50" style=background-color:orange><center></center></td>
+                <td title="antoine.krebs@gmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://fr.linkedin.com/in/antoine-krebs-91070793">PPAK</a></small></center></td>
+				<td title="antoinekrebs" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><a href="https://www.youtube.com/@AntoineKREBS-pj6ie">PPAK</a></center></td>
+				<td title="28/11/1990" style=background-color:orange><center></center></td>
+                <td title="162, boulevard Diderot
+				Paris XIIème" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center>géomètre</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>ex-ami de Blaise.</center></td>
+            </tr>
+			
+			
+			
+			<tr>
+                
+                
+				<td><center>PMML</center></td>
+                
+                <td style=background-color:red><center></center></td>
+                <td title="lancelot.matthieu@gmail.com" style=background-color:orange><center></center></td>
+				<td style=background-color:orange><center><br><small><a href="https://www.facebook.com/matthieu.lancelot?locale=mt_MT">PMML</a></small></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://fr.linkedin.com/in/matthieu-lancelot-83058250">PMML</a></small></center></td>
+				<td title="matthieulancelot" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:green><center><br><small><a href="https://www.youtube.com/@matthieulancelot5825">PMML</a></small></center></td>
+				<td style=background-color:red><center></center></td>
+                <td title="42, rue Jean Mermoz<br />Massy" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center>traducteur</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>Blaise l'a connu à l'association Asperger Amitié (Paris) en 2013-2014.</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>PIJM</center></td>
+                <td style=background-color:red><center></center></td>
+                <td title="jean.vivien.maurice@gmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center><a href="https://www.facebook.com/jeanvivien.maurice.9">PIJM</a></center></td>
+				<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/jean-vivien-maurice-a46b7ab">PIJM<small></small></a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>Île-de-France</center></td>
+				<td style=background-color:orange><center>programmeur, informaticien</center></td>
+				<td style=background-color:orange><center>en couple avec OICL</center></td>
+				<td style=background-color:green><center>ex-ami de Blaise</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>PAWP</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://www.facebook.com/william.petitcollin?locale=mt_MT">PAWP</a/></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>				
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:green><center><br><small><a href="https://www.youtube.com/@williampetitcollin7746">PAWP</a/></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>Annecy</center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:green><center>Blaise l'a connu à Asperger Amitié en 2013.</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>PAAP</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://www.facebook.com/adrien.priscal?locale=mt_MT">PAAP</a></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><a href="https://www.tiktok.com/@adri.prcl">PAAP</a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td title="24/10/1992" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center>Aix-en-Provence</center></td>
+                <td style=background-color:orange><center>immobilier</center></td>
+                <td style=background-color:orange><center>en couple</center></td>
+                <td style=background-color:green><center>était scolarisé à l'école des Buclos (Meylan, Isère) de 1998 à 2003 <br > au collège des Buclos (Meylan, Isère) en 2003-2004 <br /> dans un collège de Propriano (Corse-du-Sud) 2004-2007 <br /> dans un lycée d'Ajaccio 2007-2010 <br /> à la faculté de Sceaux (dès 2010) puis de la Sorbonne (environ 2013 et jusqu'en 2016)</center></td>
+            </tr>
+			
+			<tr>
+                
+               
+				<td><center>PLAR</center></td>
+                <td title="+33 6 95 19 33 06" style=background-color:green><center></center></td>
+                <td title="arlette.raharisoa@yahoo.fr" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:red><center><small></small></a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td title="21/08/1949" style=background-color:orange><center></center></td>
+				<td title="65ter, rue Princess
+				Le Vésinet" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+				
+				<td style=background-color:green><center>en couple avec PLMA<br>père de PBMG et OBCA</center></td>
+				<td style=background-color:green><center>tante maternelle de Blaise</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				
+				<td><center>PLCR</center></td>
+                <td title="+33 6 82 98 58 12" style=background-color:green><center></center></td>
+                <td title="clo.carmier@gmx.fr" style=background-color:green><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:red><center><small></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td title="11/04/1955" style=background-color:green><center></center></td>
+				<td title="1079 route de Labeaume
+				Labeaume" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+				
+				<td style=background-color:green><center>mariée au père de Blaise<br /> est la mère de Blaise</center></td>
+				<td style=background-color:green><center>mère de Blaise</center></td>
+            </tr>
+			
+			
+			
+			
+			
+			
+			</table><br />
+
+        <p>Le code couleur est :</p>
+        <ul>
+            <li><span style="color: red;">_rouge :</span> aucune information</li>
+            <li><span style="color: orange;">_orange :</span> informations à vérifier</li>
+            <li><span style="color: green;">_vert :</span> informations certifiées</li>
+        </ul>
+		<ul><a href="acces_pivot.html">Retour page de connexion</a>
+		
+			
+        </ul>
+    </main>
+</body>
+</html>

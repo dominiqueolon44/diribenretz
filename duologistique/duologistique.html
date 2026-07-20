@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>duo logistique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+	<?php
+session_start();
+
+// Si l'utilisateur n'a pas passé la vérification du mot de passe, rediriger vers la page d'accueil
+if (!isset($_SESSION['auth']) || $_SESSION['auth'] !== true) {
+    header('Location: acces_duologistique.php');
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>Informations sur les membres du <i>duo logistique</i></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bienvenue sur la page des membres du <i>duo logistique</i></h1>
+    <p>Voici les informations que vous avez demandées...</p>
+</body>
+</html>
+
+	<ul><a href="acces_duologistique.html">Retour page de connexion</a>
+			
+        </ul>
+        <h1><i>duo logistique</i></h1><br>
+        <p>Tu trouveras sur le tableau suivant les informations dont Blaise dispose le <i>duo logistique</i> :</p><br>
+
+        <table border="1">
+            <tr>
+                
+               
+				<th rowspan="2"><center>code</center></th>
+                <th rowspan="2"><center>Tél/WhatsApp</center></th>
+                <th rowspan="2"><center>Courriel</center></th>
+                <th rowspan="2"><center>Facebook</center></th>
+                <th rowspan="2"><center>LinkedIn</center></th>
+				<th rowspan="2"><center>Instagram</center></th>
+				<th rowspan="2"><center>tik-tok</center></th>
+				<th rowspan="2"><center>Youtube</center></th>
+				<th rowspan="2"><center>date de naissance</center></th>
+                <th rowspan="2"><center>Résidence</center></th>
+                <th rowspan="2"><center>Profession</center></th>
+                <th rowspan="2"><center>Situation matrimoniale</center></th>
+                <th><center>Infos complémentaires</center></th>
+            </tr>
+
+		<tr>
+        
+            </tr>
+			
+			
+			
+			<tr>
+                
+                
+				<td><center>DGCRB</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td title="LinkedIn · Rémy Brikh-Astier" style=background-color:orange><center></center></td>
+				<td title="remy_b_a - Rémy Brikh-Astier" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td title="Château du Grand Causses" style=background-color:orange><center>Castres</center></td>
+				<td title="agent immobilier" style=background-color:orange><center></center></td>
+				<td style=background-color:green><center>en couple avec DGCLW</center></td>
+                <td style=background-color:green><center>compagnon de DGCLW</center></td>
+            </tr>
+			
+			
+			<tr>
+               
+                
+				<td><center>DGCLW</center></td>
+                <td title="+33 6 09 10 25  06" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td title="Luc Willemain - Architecture & Planning Professional" style=background-color:orange><center><br><small></small></center></td>
+				<td title="Luc Willemain (@chateauducausse) · Castres" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td title="Château du Grand Causses" style=background-color:orange><center>Castres</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>en couple avec DGCRB<br />enfants nés vers 2009 de son ex-femme</center></td>
+                
+                <td style=background-color:green><center>rencontré lors de soirées jeux de sociétés AccessiJeux à Paris XII<sup>ème</sup> fin 2016</center></td>
+            </tr>
+			
+			
+            
+			
+			
+			
+			
+			
+			
+			
+			</table><br />
+
+        <p>Le code couleur est :</p>
+        <ul>
+            <li><span style="color: red;">_rouge :</span> aucune information</li>
+            <li><span style="color: orange;">_orange :</span> informations à vérifier</li>
+            <li><span style="color: green;">_vert :</span> informations certifiées</li>
+        </ul>
+		<ul><a href="acces_duologistique.html">Retour page de connexion</a>
+		
+			
+        </ul>
+    </main>
+</body>
+</html>

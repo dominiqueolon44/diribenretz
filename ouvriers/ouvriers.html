@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>Ouvriers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+	<?php
+session_start();
+
+// Si l'utilisateur n'a pas passé la vérification du mot de passe, rediriger vers la page d'accueil
+if (!isset($_SESSION['auth']) || $_SESSION['auth'] !== true) {
+    header('Location: acces_diribenretz.php');
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>Informations sur les ouvriers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bienvenue sur la page des ouvriers</h1>
+    <p>Voici les informations que vous avez demandées...</p>
+</body>
+</html>
+
+	<ul><a href="acces_ouvriers.html">Retour page de connexion</a>
+			
+        </ul>
+        <h1>Ouvriers</h1><br>
+        <p>Tu trouveras sur le tableau suivant les informations dont l'auteur dispose sur chaque personne lui nuisant et qui fera ce STO (Service du Travail Obligatoire) :</p><br>
+
+        <table border="1">
+            <tr>
+                
+                
+				<th rowspan="2"><center>code</center></th/>
+                <th rowspan="2"><center>Tél/WhatsApp</center></th>
+				<th rowspan="2"><center>Courriel</center></th>
+                <th rowspan="2"><center>Facebook</center></th>
+                <th rowspan="2"><center>LinkedIn</center></th>
+				<th rowspan="2"><center>Instagram</center></th>
+				<th rowspan="2"><center>tik-tok</center></th>
+				<th rowspan="2"><center>Youtube</center></th>
+				<th rowspan="2"><center>date de naissance</center></th>
+                <th rowspan="2"><center>Profession</center></th>
+				<th rowspan="2"><center>Résidence</center></th>
+                <th rowspan="2"><center>Situation matrimoniale</center></th>
+                <th rowspan="2"><center>Infos complémentaires</center></th>
+            </tr>
+		 <tr>
+            	
+            </tr>
+            <tr>
+                
+                
+				<td><center>OBCA</center></td>
+                <td title="+33 6 98 46 52 13
+				ou +33 6 35 15 42 72 ou 
+				+33 6 83 99 68 07" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><a href="https://www.facebook.com/chloe.bidou">OBCA </a></center></td>
+				<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/chloe-a">OBCA<br>Mora Mora<small></small></a></center></td>
+				<td title="Chloé Bidou" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td title="09/01/1987" style=background-color:green><center></center></td>
+                <td style=background-color:orange><center>Fondatrice Mora-Mora (boissons)</center></td>
+				<td title="13, rue de Solférino, Boulogne-Billancourt" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:green><center>cousine maternelle de Blaise. Est intervenue dans  <a href="https://www.youtube.com/watch?v=FG8LiwBV_S8">l'émission</a></center></td>
+            </tr>
+			
+			
+            <tr>
+                
+                
+				<td><center>OIRB</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>Île-de-France</center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:green><center>a été à l'association Asperger Amitié (à Paris) en 2014-2015)</center></td>
+            </tr>
+            <tr>
+                
+               
+				<td><center>OLCB</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/clementberlioux">OLCB</a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center>Ingénieur radio</center></td>
+				<td style=background-color:orange><center>Lyon</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>était scolarisé en 1<sup>ère</sup>S1 au lycée Philippine Duchesne (Corenc) en 2008-2009</center></td>
+            </tr>
+			<tr>
+                
+                
+				<td><center>OFCB</center></td>
+                <td title="+33 6 26 03 74 92
+				ou +33 6 66 63 68 79" style=background-color:orange><center></center></td>
+                <td title="celineizac2014@gmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=100080631043703">OFCB</a></center></td>
+                <td style=background-color:orange><center><a href="https://fr.linkedin.com/in/c%C3%A9line-burgaudeau-260488238/en?trk=people-guest_people_search-card">OFCB<small><br>closeuse</small></a></center></td>
+				<td title="c_burgaudeau<br >celine_moreau_burgaudeau"  style=background-color:orange><center></center></td>
+				<td style=background-color:orange><center><a href="https://www.tiktok.com/@celineburgaudeau">OFCB</a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td title="10/07/1994" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center>closeuse</center></td>
+				<td title="10 place de l'Église
+				Frossay" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center>mariée<br>2 fils (1<sup>er</sup> né vers 2016, le second en 2023)</center></td>
+                <td style=background-color:green><center>closeuse, dîte <i>Success Manager</i> dans le cadre de l'accompagnement Phénix de la coach vocale Éléna Hurstel</center></td>
+            </tr>
+            <tr>
+                
+                
+				<td><center>OHPC</center></td>
+                <td title="+33 6 77 87 69 53" style=background-color:orange><center></center></td>
+                <td title="patrickcarmier@hotmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center><a href="https://www.facebook.com/patrick.carmier.9">OHPC </a></small></center></td>
+                <td style=background-color:orange><center><a href="https://fr.linkedin.com/in/patrick-carmier-93767034">OHPCr<br><small>Eupraxie</small></a></center></td>
+                <td title="carmierpatrick" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:green><center><br><small><a href="https://www.youtube.com/@pat7406">OHPC</small></a></center></td>
+				<td title="29/03/1070" style=background-color:green><center></center></td>
+                <td style=background-color:orange><center>Promoteur immobilier</center></td>
+				<td title="10, rue de Mulhouse
+				Houilles" style=background-color:orange><center></center></td>
+                <td style=background-color:green><center>marié à Priscilla depuis 2004<br>Marine née le 12 mars 1999<br>Pauline née le 18 octobre 2002<br>Matthieu (fils de Marine) né le 9 janvier 2024. Marine a eu un deuxième enfant fin 2025.</center></td>
+                <td style=background-color:green><center>cousin paternel de Blaise</center></td>
+            </tr>
+            <tr>
+                
+                
+				<td><center>OMNC</center></td>
+                <td style=background-color:red><center></center></td>
+                <td title="nikorennes@gmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center><a href="https://www.facebook.com/nikolalalaaa">OMNC</a><br><small></small></center></td>
+                <td style=background-color:orange><center><a href="https://fr.linkedin.com/in/nicolas-chareyre-5aa29099">OMNC<br><small>analyste développeur</small></a></center></td>
+                <td title="nicolas_chrr" style=background-color:orange><center></center></td>
+				<td style=background-color:orange><center<a href="https://www.tiktok.com/@nicolaschareyre4">OMNC</a></center></td>
+				<td style=background-color:orange><center><br><small><a href="https://www.youtube.com/@nicolaschareyre3245">OMNC</small></a></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center>analyste développeur</center></td>
+				<td style=background-color:orange><center>Montrouge</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>a été à l'association Asperger Amitié (à Paris) en 2014-2015</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>OMJD</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=100087409542217">OMJD</a><br><small></small></center></td>
+                <td style=background-color:red><center><br><small></small></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>Morges</center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:green><center>était scolarisé en G1 (cycle géomètre) à Geodata (Champs-sur-Marne) en 2012-2013</center></td>
+            </tr>
+			
+			
+			<tr>
+                
+                <td><center>OICL</center></td>
+                <td style=background-color:red><center></center></td>
+                <td title="catherine.lahuerta@gmail.com" style=background-color:orange><center></center></td>
+                <td style=background-color:red><center><br><small></small></center></td>
+                <td style=background-color:red><center><br><small></small></center></td>
+				<td style=background-color:red><center><br><small></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center>petite enfance</center></td>
+				<td style=background-color:orange><center>Île-de-France</center></td>
+                <td style=background-color:orange><center>en couple avec PIJM</center></td>
+                <td style=background-color:green><center>ex-amie, connaissances communes avec Blaise</center></td>
+            </tr>
+			
+			
+			
+			<tr>
+                
+                
+				<td><center>OIJR</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center><br><small></small></center></td>
+                <td style=background-color:orange><center><a href="https://fr.linkedin.com/in/jean-reulier-50840282">OIJR</small></a></center></td></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>Île-de-France</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>était aux cafés rencontre de l'association Asperger Amitié (Paris) en 2013-2014</center></td>
+            </tr>
+			
+			<tr>
+                
+               
+				<td><center>OLLR</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><br><small><a href="https://www.facebook.com/LisaR26?locale=mt_MT">OLLR</a></small></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>Indépendante</center></td>
+                <td title="9, rue Dime
+				Le Grand-Serre" style=background-color:orange><center></center></td>
+                <td style=background-color:orange><center>mariée</center></td>
+                <td style=background-color:green><center>a suivi l'accompagnement Phénix de la coach et mentore vocale Éléna Hurstel en 2023</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>OIAS</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:orange><center><a href="https://www.facebook.com/aurore.schmidt">OIAS</a><br><small></small></center></td>
+                <td style=background-color:red><center><br><small></small></center></td>
+                <td title="auroreschmidt81" style=background-color:orange><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>Île-de-France</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>ex-compagne d'Eddy Perret, ancien ami de Blaise</center></td>
+            </tr>
+			
+			<tr>
+                
+                
+				<td><center>OMAV</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:red><center><br><small></small></center></td>
+                <td style=background-color:orange><center><small><a href="https://fr.linkedin.com/in/adrien-verburgh-701035172">OMAV</small></a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center><br><small><a href="https://www.youtube.com/@adrienverburgh13">OMAV</small></a></center></td>
+				<td style=background-color:red><center></center></td>
+				<td style=background-color:orange><center>chargé d'études exploitation - SNCF</center></td>
+				<td style=background-color:orange><center>Marseille</center></td>
+                <td style=background-color:red><center></center></td>
+                <td style=background-color:green><center>connu par l'association Asperger Amitié en 2013</center></td>
+            </tr>
+			
+			
+			   
+        </table><br>
+
+        <p>Le code couleur est :</p>
+        <ul>
+            <li><span style="color: red;">_rouge :</span> aucune information</li>
+            <li><span style="color: orange;">_orange :</span> informations à vérifier</li>
+            <li><span style="color: green;">_vert :</span> informations certifiées</li>
+        </ul>
+		<ul><a href="acces_ouvriers.html">Retour page de connexion</a>
+			
+        </ul>
+    </main>
+</body>
+</html>
